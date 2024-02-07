@@ -17,4 +17,3 @@ Images collected can be processed through AMI-DC, which has classifiers for the 
 
 [Mila](https://mila.quebec/en/), [Space for Life](https://espacepourlavie.ca/), [UK Centre for Ecology & Hydrology](https://www.ceh.ac.uk/), [Vermont Atlas of Life](https://val.vtecostudies.org/)
 
-More here
