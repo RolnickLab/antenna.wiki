@@ -1,4 +1,4 @@
-# AMI Testing Instructions
+# ADC Testing Instructions
 
 Here is a summary of the current functions and the questions you should be able to answer. Pick one or more categories of functions to review and provide feedback on.
 Current test build: https://deploy-preview-339--ami-web.netlify.app/
