@@ -1,7 +1,24 @@
 # Project Tracking
-Work is currently track in the following Github Project : https://github.com/orgs/RolnickLab/projects/8
+Work is currently tracked in the following Github Project : https://github.com/orgs/RolnickLab/projects/8
 
 # Github Milestones
+**[Github Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones)**
+in this project are used like [epics](https://www.atlassian.com/agile/project-management/epics) 
+and [user-stories](https://www.atlassian.com/agile/project-management/user-stories) are used in Jira.
+
+They represent groups of related issues that aim to solve a specific problem in a given time frame.
+
+A **Milestone** in this project can be use to represent the following:
+* Related group of issues around a specific theme/problem
+  * _Improve performance of database queries_
+* A parent task for issues that implement a larger functionality or body of work
+  * _Implement auto-deploy mechanism of new models_
+* An end goal from a user perspective
+  * _Allow users to add datasets via new self-service module_
+
+All **Milestones** should have due dates. **Milestones** and their issues should always be part of ongoing or committed work efforts.
+
+If you just want to group issues together or classify them, please consider using **Labels** instead.
 
 # Sprints
 
@@ -20,18 +37,28 @@ allows the team to have more autonomy overall.
 Priority should be in relation to how urgent an issue is in the context of current project goals.
 
 Ex:
-* A feature that has already been committed to by the team and/or is required by a partner in their day-to-day operations would be High priority.
-* A feature that has been requested but is an improvement (but not a blocker) for existing workflows would be Normal priority.
+* An issue already committed to by the team and/or vital for a partner would be High priority.
+* A feature that has been requested, but not a blocker for existing workflows would be Normal priority.
 * A bug that prevents a core feature of the platform from working would be of Critical priority.
-* A bug that is an annoyance or affects a only tiny part of the code base would be Low priority
+* A bug that is an annoyance or affects a only tiny part of the code base would be Low priority.
 
 ### Size
-This is the first level of estimation and is required for all new issues. This estimate is a general, non-committing ball-park estimation.
+This is the first level of estimation and is required for all new issues. This estimate is a ball-park estimation so we have some idea of the amount of work required.
 
 ### Estimate
-This should be filled after an preliminary analysis of the task has been done. Its usefulness is to help plan at the sprint level and help with timeline projections and project tracking.
+This should be filled after a preliminary analysis of the task has been done. Its usefulness is to help plan at the sprint level and help with timeline projections and project tracking.
 
 The estimate should be in person-days and should include appropriate time for the applicable steps (analysis, implementation, tests, documentation, review and deployment).
+
+An estimate that is larger than 6 person-days indicates that an issue might be too big and probably needs to be split 
+into smaller issues. The bigger the estimate, the more likely the estimate is off.
+
+Ex. a larger task split into 3 separate tasks: 
+1. a first task that is purely analysis and exploration
+2. a second task that refactors existing code in preparation of the new feature
+3. a final task that implements the new feature itself
+
+Estimates are NOT commitments and should be revised when needed (and as soon as needed); they are metrics to help us on one hand budget our capacity and on the other have a better idea of what we can achieve in a given span of time. 
 
 ### Sprint
 
