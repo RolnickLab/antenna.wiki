@@ -1,7 +1,7 @@
 # Project Tracking
 Work is currently track in the following Github Project : https://github.com/orgs/RolnickLab/projects/8
 
-# Milestones
+# Github Milestones
 
 # Sprints
 
