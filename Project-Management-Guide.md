@@ -21,8 +21,38 @@ All **Milestones** should have due dates. **Milestones** and their issues should
 If you just want to group issues together or classify them, please consider using **Labels** instead.
 
 # Sprints
+We use sprints in this project simply to structure the work in a digestible way
 
 # Creating Issues
+Issues represent a specific ideas, tasks or problems. They are the building blocks we use to keep track of what needs to be done 
+in the project.
+
+You are strongly encouraged to use the templates provided when creating new issues.
+
+When creating a new issue:
+* Fill the different sections of the issue template
+* Fill the appropriate fields on the right side
+  * Assign the issue as soon as possible (when possible)
+  * Labels
+  * Projects
+  * Milestones
+
+[Good example](https://github.com/RolnickLab/antenna/issues/671)
+
+## Labels
+[The labels field](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels) should be used 
+whenever possible to help with the organisation of issues.
+
+Labels can represent the kind of work required by an issue (_new feature_, _bug_, ect.), the platform components that are concerned (_frontend_, _backend_, _infrastructure_, etc.) or any other useful information or category (_good first issue_, _needs elaboration_, _duplicate_, etc.)
+
+Please be mindful when creating new labels to avoid confusion or duplication with existing labels.
+
+Labels are not limited to issues and can be used in Pull Requests and discussions too.
+
+## Milestones
+Link the issue to an appropriate Milestone, if applicable. 
+
+If you feel the need to add an issue to multiple milestones (which can't be done in Github anyway), your issue probably needs to be redefined or you are not using milestones appropriately (please see the Milestones section above).
 
 ## Project Fields
 
@@ -43,7 +73,8 @@ Ex:
 * A bug that is an annoyance or affects a only tiny part of the code base would be Low priority.
 
 ### Size
-This is the first level of estimation and is required for all new issues. This estimate is a ball-park estimation so we have some idea of the amount of work required.
+This is the first level of estimation and is required for all new issues. This estimate is a ball-park estimation and helps with initial 
+scoping when planning sprints and milestones.
 
 ### Estimate
 This should be filled after a preliminary analysis of the task has been done. Its usefulness is to help plan at the sprint level and help with timeline projections and project tracking.
@@ -61,9 +92,5 @@ Ex. a larger task split into 3 separate tasks:
 Estimates are NOT commitments and should be revised when needed (and as soon as needed); they are metrics to help us on one hand budget our capacity and on the other have a better idea of what we can achieve in a given span of time. 
 
 ### Sprint
-
-## Labels
-
-## Milestones
 
 # Creating Pull Requests
