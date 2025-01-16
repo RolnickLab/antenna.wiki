@@ -21,7 +21,19 @@ All **Milestones** should have due dates. **Milestones** and their issues should
 If you just want to group issues together or classify them, please consider using **Labels** instead.
 
 # Sprints
-We use sprints in this project simply to structure the work in a digestible way
+We use sprints in this project simply to structure the work in a digestible way.
+
+We strive for sprints that are achievable; it's better to complete a sprint and get a head start on the next one, 
+than constantly dragging issues from sprint to sprint.
+
+That being said, sprints are built on estimates, and estimates are not easy to get right.
+
+# Working with Issues
+Once an issue is created and work is ready to start, you should either create the branch using the **Create a branch** option in the *Development* field, or manually link the branch to it's issue. 
+
+<img src="https://github.com/user-attachments/assets/c63fc961-2571-40f8-acf8-6f1796538f24" alt="drawing" width="400"/>
+
+This is important in order to easily be able to track the work being done, especially when an issue is paused for a while and taken up by a different person later.
 
 # Creating Issues
 Issues represent a specific ideas, tasks or problems. They are the building blocks we use to keep track of what needs to be done 
