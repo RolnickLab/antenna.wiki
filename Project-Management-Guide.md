@@ -30,9 +30,9 @@ That being said, sprints are built on estimates, and estimates are not easy to g
 
 ### The life of a ticket:
 
-* All Issues 
-* Add Backlog status
-* Schedule in a Sprint
+* All Issues begin in the [Issues list](https://github.com/RolnickLab/antenna/issues)
+* Add Backlog status if we want to address the ticket (can be tagged Backlog & prioritized at any time)
+* Schedule in a Sprint when starting a sprint or planning ahead
 * Assign person who needs to define the ticket
 * Add "Ready to be picked up" tag
 
