@@ -28,6 +28,10 @@ than constantly dragging issues from sprint to sprint.
 
 That being said, sprints are built on estimates, and estimates are not easy to get right.
 
+### The life of a ticket:
+
+All Issues -> Add Backlog status -> Schedule in a Sprint -> Assign person who needs to define the ticket -> Add "Ready to be picked up" tag
+
 # Working with Issues
 Once an issue is created and work is ready to start, you should either create the branch using the **Create a branch** option in the *Development* field, or manually link the branch to it's issue. 
 
