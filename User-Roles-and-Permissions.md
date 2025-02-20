@@ -1,4 +1,4 @@
-User roles and permissions
+
 ## Overview
 
 This document outlines the roles and permissions system introduced in the Antenna project. It covers:
