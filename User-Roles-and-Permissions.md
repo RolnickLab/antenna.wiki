@@ -22,3 +22,35 @@ The permissions framework provides fine-grained object-level access control for 
 * Project Manager: Auto-assigned to the project owner upon project creation.
 
 * Basic Member: Auto-assigned to project members when they join a project.
+
+
+## Managing Roles via Django Admin UI
+
+### Assigning/Removing Roles in Admin UI
+
+Navigate to the Django Admin Panel:
+
+Go to Users (/admin/users/user/)
+<img width="1719" alt="image" src="https://github.com/user-attachments/assets/a11a1177-5308-473d-ac01-48425e3e0a64" />
+
+
+
+Click on the user you want to modify.
+
+<img width="1443" alt="image" src="https://github.com/user-attachments/assets/508aea65-a720-4e68-af16-3ab6c5d0f97c" />
+
+To Assign a Role:
+
+Scroll to the Groups section.
+
+Select the appropriate role (Project Manager, Basic Member, or Identifier).
+
+Click Save.
+
+
+
+To Remove a Role:
+
+Deselect the role from the Groups section.
+
+Click Save.
