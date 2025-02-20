@@ -31,19 +31,24 @@ The permissions framework provides fine-grained object-level access control for 
 Navigate to the Django Admin Panel:
 
 Go to Users (/admin/users/user/)
-<img width="1719" alt="image" src="https://github.com/user-attachments/assets/a11a1177-5308-473d-ac01-48425e3e0a64" />
+![image](https://github.com/user-attachments/assets/e34671a7-b520-48c4-92f8-569338648193)
 
 
 
 Click on the user you want to modify.
 
-<img width="1443" alt="image" src="https://github.com/user-attachments/assets/508aea65-a720-4e68-af16-3ab6c5d0f97c" />
+![image](https://github.com/user-attachments/assets/e8528e1b-5a95-443d-8237-d448d6bf47ca)
 
 To Assign a Role:
 
 Scroll to the Groups section.
 
-Select the appropriate role (Project Manager, Basic Member, or Identifier).
+Select the permission group with project and  appropriate role (Project Manager, Basic Member, or Identifier).
+The groups are name following this format : `{project_id}_{project_name}_{role_name}`
+![image](https://github.com/user-attachments/assets/6f6fa5c5-0b56-4dac-97dc-075b92ea4c6e)
+<img width="1365" alt="image" src="https://github.com/user-attachments/assets/28eae220-42a8-4620-a966-56748a5527d0" />
+
+
 
 Click Save.
 
