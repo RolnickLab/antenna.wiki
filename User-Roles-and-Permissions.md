@@ -63,6 +63,7 @@ The groups are name following this format : `{project_id}_{project_name}_{role_n
 
 
 #### Assigning Object-Level Permissions via Django Admin
+
 ##### To Assign Permissions to a User on a project:
 1. Navigate to the Project Page:
 
@@ -86,7 +87,7 @@ Open Django Admin and go to Projects (/admin/main/project/).
 
 
 
-#### To Assign Permissions to a Group on a project:
+##### To Assign Permissions to a Group on a project:
 
 1. Go to the project's  Object Permissions page.
 ![image](https://github.com/user-attachments/assets/10e3976d-ae28-4281-9aab-7e5c89424f2e)
