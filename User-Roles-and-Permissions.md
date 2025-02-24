@@ -14,7 +14,7 @@ The permissions framework provides fine-grained object-level access control for 
 | Role Name   | Permissions   |
 |------------|------------|
 | Project Manager |Full control over the project and related entities. Can add, edit, delete all project-related objects.  |
-| Basic Member| Can view and update project information. Can star a Source Image| 
+| Basic Member| Can view project information. Can star a Source Image. Project will show under "My Projects". | 
 | Identifier | Can create, update, and delete Identifications but only for those created by the user. | 
 
 ### Role Auto-Assignment
