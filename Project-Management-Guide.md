@@ -96,12 +96,9 @@ Ex:
 This is the first level of estimation and is required for all new issues. This estimate is a ball-park estimation and helps with initial 
 scoping when planning sprints and milestones.
 
-### Estimate
-This should be filled after a preliminary analysis of the task has been done. Its usefulness is to help plan at the sprint level and help with timeline projections and project tracking.
+The estimate is in person-days and should include appropriate time for the applicable steps (analysis, implementation, tests, documentation, review and deployment).
 
-The estimate should be in person-days and should include appropriate time for the applicable steps (analysis, implementation, tests, documentation, review and deployment).
-
-An estimate that is larger than 6 person-days indicates that an issue might be too big and probably needs to be split 
+An XL size indicates that an issue might be too big and probably needs to be split 
 into smaller issues. The bigger the estimate, the more likely the estimate is off.
 
 Ex. a larger task split into 3 separate tasks: 
