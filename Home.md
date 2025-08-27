@@ -1,4 +1,4 @@
-## Welcome to the ami-platform wiki!
+## Welcome to the Antenna wiki!
 
 We are currently in process of formalizing our documentation and migrating everything to an MkDocs powered GitHub page - https://rolnicklab.github.io/antenna-docs/
 
